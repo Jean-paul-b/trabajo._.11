@@ -1,0 +1,32 @@
+public class Dispositivo {
+    protected String marca;
+    protected boolean encendido;
+
+    public void conectarCorriente() {
+        encendido = true;
+        System.out.println("El dispositivo está encendido.");
+    }
+}
+("--------------------------------------------------------------")
+public class Televisor extends Dispositivo {
+
+    private int pulgadas;
+
+    public static void main(String[] args) {
+
+        Televisor tv = new Televisor();
+
+        // Atributos heredados
+        tv.marca = "Samsung";
+
+        // Atributo propio
+        tv.pulgadas = 55;
+
+        // Encender usando el método heredado
+        tv.conectarCorriente();
+
+        // Mostrar datos
+        System.out.println("Marca del televisor: " + tv.marca);
+        System.out.println("Tamaño: " + tv.pulgadas + " pulgadas");
+    }
+}
